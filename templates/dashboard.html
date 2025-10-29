@@ -8,6 +8,7 @@
 <body>
     <h2>Bienvenido, {{ user.username }}</h2>
     <a href="{{ url_for('logout') }}">Cerrar sesión</a>
+
     <h3>Crear nuevo post</h3>
     <form method="POST">
         <label for="title">Título:</label>
@@ -16,6 +17,7 @@
         <textarea id="content" name="content" required></textarea><br><br>
         <button type="submit">Crear post</button>
     </form>
+
     <h3>Mis posts</h3>
     <ul>
         {% for post in posts %}
